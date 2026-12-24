@@ -1,0 +1,105 @@
+:root {
+  /* Deep Space & Observatory Surface Hierarchy */
+  --bg-void: #04070e;
+  --bg-panel: rgba(8, 14, 24, 0.80);
+  --bg-panel-solid: #09101d;
+  --bg-surface: rgba(16, 25, 42, 0.68);
+  --bg-surface-hover: rgba(25, 38, 62, 0.82);
+  --bg-input: rgba(6, 11, 20, 0.88);
+  --bg-elevated: rgba(12, 20, 35, 0.94);
+
+  /* Hairline Borders */
+  --border-subtle: rgba(148, 178, 214, 0.12);
+  --border-default: rgba(148, 178, 214, 0.20);
+  --border-strong: rgba(122, 184, 255, 0.42);
+
+  /* Text Hierarchy */
+  --text-primary: #eaf0f8;
+  --text-secondary: #a2b4cb;
+  --text-muted: #6c7f99;
+
+  /* Restrained Scientific Accents */
+  --accent-blue: #78b4f5;
+  --accent-blue-dim: rgba(120, 180, 245, 0.16);
+  --accent-teal: #4cb8a3;
+  --accent-teal-dim: rgba(76, 184, 163, 0.16);
+  --accent-amber: #e0a458;
+  --accent-amber-dim: rgba(224, 164, 88, 0.16);
+  --accent-coral: #df6f64;
+  --accent-coral-dim: rgba(223, 111, 100, 0.18);
+
+  /* Typography — offline-safe precision stacks */
+  --font-sans: 'Inter', 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, monospace;
+
+  /* Layout Metrics */
+  --top-hud-h: 48px;
+  --left-w: 274px;
+  --right-w: 308px;
+  --timeline-h: 58px;
+  --panel-gap: 12px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Elevation & Motion */
+  --shadow-panel: 0 12px 32px rgba(0, 0, 0, 0.48);
+  --blur-glass: blur(14px);
+  --transition-fast: 140ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-panel: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 178, 214, 0.22);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 178, 214, 0.36);
+}

@@ -1,0 +1,32 @@
+{
+  "name": "COSMOS — 3D Universe Simulator",
+  "short_name": "COSMOS",
+  "description": "Interactive 3D N-body Universe Simulator with custom Newtonian physics, black hole accretion shader, and 8 cosmic scenarios.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#04070e",
+  "theme_color": "#04070e",
+  "categories": ["education", "utilities", "science"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
