@@ -81,7 +81,10 @@ export class TopHudView {
       <div class="top-group">
         <div class="brand">
           <span class="brand-mark">${ICONS.orbitLogo}</span>
-          <h1>COSMOS</h1>
+          <div class="brand-text">
+            <h1>COSMOS</h1>
+            <span class="brand-credit">by Abhishek</span>
+          </div>
         </div>
         <button id="btn-toggle-left" class="btn icon-only ${state.leftOpen ? 'active' : ''}" title="Toggle Explorer & Scenarios Panel" aria-label="Toggle Left Panel">${ICONS.panelLeft}</button>
         <button id="btn-scenario-chip" class="scenario-chip hide-narrow" title="${escapeHtml(state.scenario.subtitle)}" type="button" style="cursor:pointer;">

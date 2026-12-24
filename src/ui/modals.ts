@@ -167,6 +167,9 @@ export class ModalManager {
               <div><span class="kbd">WASD / QE</span> Free Camera</div>
             </div>
           </div>
+          <div style="padding-top:8px;border-top:1px solid var(--border-subtle);text-align:center;font-size:11px;color:var(--text-muted);letter-spacing:0.03em;">
+            Built by Abhishek
+          </div>
         </div>
       </div>
     `;

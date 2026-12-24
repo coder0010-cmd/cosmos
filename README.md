@@ -61,3 +61,7 @@ You can serve `dist/` with any static local HTTP server (e.g., `npx vite preview
 - **Mobile & Tablet:** 1-finger drag to orbit · 2-finger pinch/drag to zoom & pan · Tap to select (opens Inspector bottom sheet) · Double-tap to focus & track · Virtual touch D-pad in Free Cam mode
 - **Installable PWA:** Serves `manifest.webmanifest`, PNG/SVG app icons, and an offline service worker (`sw.js`) so you can **Add to Home Screen** on iOS Safari or Android Chrome for full-screen standalone launch with offline support.
 - Auto-defaults to **Low** graphics quality on viewports ≤ 860px (adjustable anytime inside the **Overlays** sheet) and widens FOV smoothly in portrait orientation.
+
+---
+
+Built by Abhishek.

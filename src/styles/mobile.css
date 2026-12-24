@@ -106,6 +106,11 @@ body,
     letter-spacing: 0.14em;
   }
 
+  .brand-credit {
+    font-size: 8.5px;
+    margin-top: 1px;
+  }
+
   /* Hide desktop sidebar toggles & bulky dropdowns replaced by mobile nav/sheets */
   #btn-toggle-left,
   #btn-toggle-right,

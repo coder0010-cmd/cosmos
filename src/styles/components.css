@@ -17,6 +17,12 @@
   color: var(--accent-blue);
 }
 
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
 .brand h1 {
   margin: 0;
   font-size: 13.5px;
@@ -24,6 +30,16 @@
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--text-primary);
+}
+
+.brand-credit {
+  margin-top: 2px;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  opacity: 0.8;
+  white-space: nowrap;
 }
 
 .scenario-chip {
