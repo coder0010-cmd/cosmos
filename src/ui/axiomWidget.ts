@@ -1,8 +1,7 @@
 /**
  * Zero-dependency Context-Aware AXIOM Copilot (SCAR TERMINAL)
  * Mounted directly inside PROJECT COSMOS (TypeScript + Three.js PWA).
- * Zero API keys in client code — routes through hardened Cloudflare Worker proxy
- * with hard 10s timeout + rich instant local guide fallback.
+ * Connects to the SCAR Terminal service with instant local guide fallback.
  */
 
 export interface AxiomFaq {
