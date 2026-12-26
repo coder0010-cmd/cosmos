@@ -53,7 +53,7 @@ function bootstrap(): void {
       accentHex: '#78b4f5',
       bottomOffsetPx: 82,
       welcomeMessage:
-        'Welcome! Main **AXIOM** hoon — **PROJECT COSMOS** (Built by **Abhishek**) ka orbital physics & black hole guide.\n\nMujhse **Verlet vs RK4**, **8 scenarios**, **Three-Body Figure-8**, **Sgr A* Black Hole (`r_s`, photon sphere, ISCO)**, ya **controls** ke baare me pooch sakte ho!',
+        'Welcome! Main **AXIOM** hoon — **PROJECT COSMOS** (Built by **Abhishek**) ka orbital physics & black hole guide.\n\nMujhse **Verlet vs RK4**, **8 scenarios**, **Three-Body Figure-8**, **Sagittarius A-star Black Hole** (`r_s`, photon sphere, ISCO), ya **controls** ke baare me pooch sakte ho!',
       suggestedPrompts: [
         'Compare Velocity Verlet, Leapfrog & RK4',
         'Explain the Black Hole scenario (r_s & ISCO)',
